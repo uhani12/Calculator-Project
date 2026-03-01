@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+</head>
+<body>
+        <center>
+    <h1> Calculator</h1>
+
+    <div class="calculator">
+        <input type="text" id="display" readonly>
+        <br>
+        <div class="buttons">
+            <button onclick="cleardisplay()">C</button>
+            <button onclick="appendvalue('/')">/</button>
+            <button onclick="appendvalue('*')">*</button>
+            <button onclick="appendvalue('-')">-</button>
+
+
+            <button onclick="appendvalue('7')">7</button>
+            <button onclick="appendvalue('8')">8</button>
+            <button onclick="appendvalue('9')">9</button>
+            <button onclick="appendvalue('+')" class="Plus">+</button>
+           
+
+            <button onclick="appendvalue('4')">4</button>
+            <button onclick="appendvalue('5')">5</button>
+            <button onclick="appendvalue('6')">6</button>
+            
+
+
+            <button onclick="appendvalue('1')">1</button>
+            <button onclick="appendvalue('2')">2</button>
+            <button onclick="appendvalue('3')">3</button>
+            <!-- <button onclick="calculate('=')" class="Equal">=</button> -->
+            <button onclick="appendvalue('0')" class="Zero">0</button>
+              <button onclick="calculate('=')" class="Equal">=</button>
+        
+        
+        
+        </div>
+    </div>
+    </center>
+
+   
+
+</body>
+</html>
